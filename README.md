@@ -6,6 +6,8 @@ Authorized-lab proof of concept for testing an unauthenticated code-injection pa
 
 Use only against systems you own or have explicit permission to test. Do not scan or exploit public targets. Coordinate disclosure with the vendor before testing or publishing against an unpatched product.
 
+![PoC output](image.png)
+
 ## Setup
 
 ```bash
